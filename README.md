@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Sama — a Discord app that turns voice channels into a cinema">
+<img src="assets/logo.png" width="128" alt="Sama">
+
+# سما · Sama
 
 **A Discord app that turns voice channels into a cinema.**
 
@@ -16,9 +18,9 @@ look like a streaming app, not a bot.
 <img src="https://img.shields.io/badge/Python-3.12-201F1D?style=for-the-badge&logo=python&logoColor=EDE9E2&labelColor=201F1D" alt="Python 3.12"><img src="https://img.shields.io/badge/discord.py-2.6-201F1D?style=for-the-badge&logo=discord&logoColor=EDE9E2&labelColor=201F1D" alt="discord.py 2.6"><img src="https://img.shields.io/badge/TypeScript-Bun-201F1D?style=for-the-badge&logo=bun&logoColor=EDE9E2&labelColor=201F1D" alt="TypeScript on Bun"><img src="https://img.shields.io/badge/FFmpeg-201F1D?style=for-the-badge&logo=ffmpeg&logoColor=EDE9E2&labelColor=201F1D" alt="FFmpeg"><img src="https://img.shields.io/badge/Chromium-renderer-201F1D?style=for-the-badge&logo=googlechrome&logoColor=EDE9E2&labelColor=201F1D" alt="Chromium renderer"><img src="https://img.shields.io/badge/SQLite-FTS5-201F1D?style=for-the-badge&logo=sqlite&logoColor=EDE9E2&labelColor=201F1D" alt="SQLite FTS5">
 </p>
 
-</div>
+**[Live →](https://trippixn.com/sama)**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
+</div>
 
 <div align="center">
 
@@ -29,9 +31,7 @@ is a preview of what it does and how it feels. The source stays private.
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
-## <img src="assets/icon-tv.png" width="22" align="top"> &nbsp;See it in action
+## See it in action
 
 **Series night: it just keeps going.** The episode ends, Up next plays over the
 credits and counts down, and the next episode starts on its own title card. The
@@ -47,9 +47,7 @@ stream ends on its own full-time card.
 
 <img src="assets/match.gif" width="100%" alt="Barcelona 6–1 PSG: Sergi Roberto's 95th-minute goal, the scoreboard card in Discord updating to 6–1, then the full-time card">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
-## <img src="assets/icon-sparkles.png" width="22" align="top"> &nbsp;Highlights
+## Highlights
 
 - **A stream that feels like an app.** Welcome, title intros, "Previously on…",
   pause, Up next over the credits, "Still watching?", an ending with picks for
@@ -69,9 +67,7 @@ stream ends on its own full-time card.
 - **Built to run unattended.** Health checks, all-time history, an owner
   dashboard and alerts; a stuck stream recovers by itself.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
-## <img src="assets/icon-code.png" width="22" align="top"> &nbsp;A peek at the code
+## A peek at the code
 
 Every screen is HTML and CSS, rendered to a picture by a headless browser. One
 colour set drives them all:
@@ -120,8 +116,6 @@ screen · SQLite with full-text search · pytest and Bun's test runner.
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.png"><img alt="Trippixn" src="assets/mark-light.png" width="30"></picture>
 
 Built by **[Trippixn](https://trippixn.com)** &nbsp;·&nbsp; [discord.gg/syria](https://discord.gg/syria)
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-short-dark.png"><img src="assets/divider-short-light.png" width="440" alt=""></picture>
 
 <sub>Sama is a private bot. This repository is a preview — the source, its configuration and its content are not published.</sub>
 

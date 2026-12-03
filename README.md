@@ -31,7 +31,7 @@ is a preview of what it does and how it feels. The source stays private.
 
 </div>
 
-## See it in action
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-play-dark.png"><img src="assets/icon-play-light.png" width="22" align="top" alt=""></picture> &nbsp;See it in action
 
 **Series night: it just keeps going.** The episode ends, Up next plays over the
 credits and counts down, and the next episode starts on its own title card. The
@@ -47,7 +47,7 @@ stream ends on its own full-time card.
 
 <img src="assets/match.gif" width="100%" alt="Barcelona 6–1 PSG: Sergi Roberto's 95th-minute goal, the scoreboard card in Discord updating to 6–1, then the full-time card">
 
-## Highlights
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-spark-dark.png"><img src="assets/icon-spark-light.png" width="22" align="top" alt=""></picture> &nbsp;Highlights
 
 - **A stream that feels like an app.** Welcome, title intros, "Previously on…",
   pause, Up next over the credits, "Still watching?", an ending with picks for
@@ -67,7 +67,7 @@ stream ends on its own full-time card.
 - **Built to run unattended.** Health checks, all-time history, an owner
   dashboard and alerts; a stuck stream recovers by itself.
 
-## A peek at the code
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-code-dark.png"><img src="assets/icon-code-light.png" width="22" align="top" alt=""></picture> &nbsp;A peek at the code
 
 Every screen is HTML and CSS, rendered to a picture by a headless browser. One
 colour set drives them all:
